@@ -12,6 +12,30 @@
 
 ---
 
+## Contents
+
+- [Overview](#overview)
+- [Repository Workflow](#repository-workflow)
+- [What is a carrier profile?](#what-is-a-carrier-profile)
+- [What the repository contains](#what-the-repository-contains)
+- [What is OTAUpload?](#what-is-otaupload)
+- [What the repository documents](#what-the-repository-documents)
+- [What is LambdaTest?](#what-is-lambdatest)
+- [What does a LambdaTest reference on an iPhone mean?](#what-does-a-lambdatest-reference-on-an-iphone-mean)
+- [What the repository documents](#what-the-repository-documents-1)
+- [Owner-reported device history and concern](#owner-reported-device-history-and-concern)
+- [Full-file findings](#full-file-findings)
+- [What the removal records establish](#what-the-removal-records-establish)
+- [What remains unproven](#what-remains-unproven)
+- [How could it have reached a never-managed personal phone?](#how-could-it-have-reached-a-never-managed-personal-phone)
+- [Public comparison search](#public-comparison-search)
+- [Evidence needed to resolve provenance](#evidence-needed-to-resolve-provenance)
+- [Scope and artifact validity](#scope-and-artifact-validity)
+- [Payload-by-payload findings](#payload-by-payload-findings)
+- [What a successful evil-twin compromise would require](#what-a-successful-evil-twin-compromise-would-require)
+- [Relationship to the Bushel / Jamf Now records](#relationship-to-the-bushel--jamf-now-records)
+- [Read-only audit code](#read-only-audit-code)
+
 ## Overview
 
 **iOS-System-Research** documents technical observations from iOS-related artifacts contained in this repository. The purpose is not to describe every part of iOS, but to explain the specific evidence collected here and place it in technical context.
